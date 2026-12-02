@@ -1,0 +1,2 @@
+markdown-array-plain-enum-crash/req_table.trlc.md:13:1: trlc error: array field 'modes' has no elements
+Processed 1 model and 3 requirement files and found 1 error

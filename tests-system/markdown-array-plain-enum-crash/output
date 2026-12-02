@@ -1,0 +1,3 @@
+markdown-array-plain-enum-crash/req_table.trlc.md:13:1: error: array field 'modes' has no elements
+| Provide at least one value of type 'Mode', separated by commas or newlines, e.g. 'Mode.<Literal>'.
+Processed 1 model and 3 requirement files and found 1 error
